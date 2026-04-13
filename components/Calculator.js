@@ -61,6 +61,7 @@ export default function Calculator() {
         <button style={buttonStyle} onClick={handleClear}>C</button>
         <button style={buttonStyle} onClick={handleEquals}>=</button>
         <button style={buttonStyle} onClick={() => handleButton('+')}>+</button>
+        <button style={buttonStyle} onClick={() => handleButton('e')}>E</button>
       </div>
     </div>
   )
